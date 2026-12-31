@@ -478,4 +478,241 @@
         </div>
 
         <div style="font-size:10px;color:#a8c2dc;line-height:1.5;margin-top:auto;">
+          <strong style="color:#fff;">Controls:</strong> A/D or Arrows to steer • W/Up Gas • S/Down Brake • <strong style="color:var(--accent);">Space/Shift</strong> Nitr: auto;
+  }
+  .lobby-header {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .eyebrow {
+    font-size: 10px; letter-spacing: 3px; color: var(--accent); font-weight: 800;
+  }
+  h1.game-logo {
+    font-family: 'Orbitron', sans-serif; font-size: clamp(26px, 5vw, 40px);
+    line-height: 0.95; margin: 4px 0 0; font-weight: 900; font-style: italic;
+    letter-spacing: -1px;
+  }
+  h1.game-logo span { color: var(--accent); }
+
+  .lobby-grid {
+    display: grid; grid-template-columns: 1fr; gap: 12px;
+  }
+  @media (min-width: 680px) {
+    .lobby-grid { grid-template-columns: 1fr 1.25fr; }
+  }
+  .card {
+    background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 16px; padding: 13px; display: flex; flex-direction: column; gap: 10px;
+  }
+  .card-title {
+    font-size: 10px; letter-spacing: 2px; color: #9fc4e8; font-weight: 800;
+    text-transform: uppercase;
+  }
+  .input-group { display: flex; gap: 8px; }
+  .text-input {
+    flex: 1; background: rgba(0, 0, 0, 0.45); border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 10px; padding: 9px 11px; color: #fff; font-size: 13px; font-weight: 700;
+    outline: none; width: 100%;
+  }
+  .text-input:focus { border-color: var(--accent); }
+  .copy-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    background: rgba(0, 0, 0, 0.45); border: 1px dashed rgba(0, 212, 255, 0.45);
+    border-radius: 10px; padding: 7px 10px;
+  }
+  .invite-code {
+    font-family: 'Orbitron', sans-serif; font-size: 12px; font-weight: 800;
+    letter-spacing: 1.5px; color: var(--accent);
+  }
+  .btn-copy {
+    border: 0; border-radius: 8px; padding: 6px 10px;
+    background: rgba(0, 212, 255, 0.2); color: #fff; font-size: 10px; font-weight: 800;
+    letter-spacing: 0.8px; cursor: pointer; transition: 0.15s;
+  }
+  .btn-copy:hover { background: var(--accent); color: #05101c; }
+
+  .mode-pills {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px;
+  }
+  .mode-btn {
+    border: 1px solid rgba(255, 255, 255, 0.16); background: rgba(0, 0, 0, 0.35);
+    color: #c8ddf0; border-radius: 10px; padding: 8px 6px; font-size: 10px; font-weight: 800;
+    cursor: pointer; text-align: center; transition: 0.15s;
+  }
+  .mode-btn.active {
+    background: linear-gradient(135deg, rgba(0, 212, 255, 0.28), rgba(107, 76, 255, 0.35));
+    border-color: var(--accent); color: #fff;
+  }
+
+  /* Car selector */
+  .car-grid {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px;
+  }
+  .car-opt {
+    border: 1.5px solid rgba(255, 255, 255, 0.14); background: rgba(0, 0, 0, 0.38);
+    border-radius: 12px; padding: 9px; cursor: pointer; transition: 0.15s;
+    display: flex; flex-direction: column; gap: 6px;
+  }
+  .car-opt.active {
+    border-color: var(--accent); background: rgba(0, 212, 255, 0.12);
+    box-shadow: 0 0 18px rgba(0, 212, 255, 0.2);
+  }
+  .car-opt-head { display: flex; align-items: center; gap: 7px; }
+  .swatch { width: 14px; height: 14px; border-radius: 50%; flex-shrink: 0; border: 1px solid #fff6; }
+  .car-name { font-size: 11px; font-weight: 900; letter-spacing: 0.5px; }
+  .stat-row { display: flex; align-items: center; gap: 6px; font-size: 9px; color: #a9c4dd; }
+  .stat-bar { flex: 1; height: 4px; background: rgba(255, 255, 255, 0.12); border-radius: 99px; overflow: hidden; }
+  .stat-fill { height: 100%; border-radius: 99px; background: var(--accent); }
+
+  .play-row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .play-btn {
+    flex: 1; min-width: 180px; border: 0; border-radius: 14px; padding: 14px 20px;
+    background: linear-gradient(100deg, #00c6ff, #4f46e5, #ff3df0);
+    background-size: 200% auto;
+    color: #fff; font-family: 'Orbitron', sans-serif; font-size: 16px; font-weight: 900;
+    letter-spacing: 2px; cursor: pointer; box-shadow: 0 10px 30px rgba(0, 150, 255, 0.35);
+    transition: transform 0.12s, background-position 0.3s;
+  }
+  .play-btn:hover { background-position: right center; }
+  .play-btn:active { transform: scale(0.97); }
+  .insta-link {
+    display: inline-flex; align-items: center; gap: 6px;
+    color: #fff; text-decoration: none; border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 13px 14px; border-radius: 14px; font-size: 12px; font-weight: 700;
+    background: rgba(255, 255, 255, 0.05);
+  }
+  .insta-link:hover { border-color: var(--accent); }
+  .lobby-footer {
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
+    gap: 8px; font-size: 10px; color: #8ea9c4; letter-spacing: 1.5px;
+  }
+
+  /* Finish & Pause modals */
+  .modal-card {
+    width: min(440px, 100%); padding: 26px 22px; border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.25); background: var(--glass);
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.85); text-align: center;
+    display: flex; flex-direction: column; gap: 14px;
+  }
+  .stats-grid {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px;
+  }
+  .stat-box {
+    background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 12px; padding: 10px;
+  }
+  .stat-box .lbl { font-size: 9px; letter-spacing: 1.5px; color: #9fc4e8; font-weight: 700; }
+  .stat-box .val {
+    font-family: 'Orbitron', sans-serif; font-size: 19px; font-weight: 900; margin-top: 3px;
+  }
+  .btn-secondary {
+    flex: 1; border: 1px solid rgba(255, 255, 255, 0.3); border-radius: 14px;
+    padding: 13px; background: rgba(255, 255, 255, 0.08); color: #fff;
+    font-family: 'Orbitron', sans-serif; font-size: 12px; font-weight: 800;
+    letter-spacing: 1.2px; cursor: pointer;
+  }
+  .btn-secondary:hover { border-color: var(--accent); }
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+
+<div id="game"></div>
+<div id="fxVignette"></div>
+<div id="hitFlash"></div>
+
+<!-- ===================== IN-GAME HUD ===================== -->
+<div id="hud">
+  <div class="hud-top-left">
+    <div class="brand-row">
+      <div class="brand-title">NAYT <span>LEGENDS</span></div>
+      <div class="pos-badge">
+        <span class="pos-num" id="posNum">4</span>
+        <span class="pos-tot" id="posTot">/ 6</span>
+      </div>
+    </div>
+    <div class="progress-wrap"><div class="progress-fill" id="progressFill"></div></div>
+    <div class="progress-label">
+      <span id="modeTag">CLASSIC 3KM</span>
+      <span id="distText">0.00 / 3.00 KM</span>
+    </div>
+  </div>
+
+  <div class="hud-top-right">
+    <div class="speed-card">
+      <span class="gear-pill" id="gearNum">G1</span>
+      <span id="speedNum">000</span>
+      <span class="speed-unit">KM/H</span>
+    </div>
+    <div class="online-pill"><span class="dot-live"></span><span id="hudOnlineCount">1,428 ONLINE</span></div>
+    <div class="hud-actions">
+      <button class="icon-btn" id="camBtn" title="Switch Camera">CAM: CHASE</button>
+      <button class="icon-btn" id="fxBtn" title="Toggle Effects">FX: ON</button>
+      <button class="icon-btn" id="muteBtn" title="Mute Audio">AUDIO: ON</button>
+      <button class="icon-btn" id="pauseBtn" title="Pause">II</button>
+    </div>
+  </div>
+
+  <div id="popupArea"></div>
+
+  <div class="hud-bottom-center">
+    <div class="score-row">
+      <span id="scoreText">000,000 PTS</span>
+      <span class="combo-pill" id="comboPill">x2</span>
+    </div>
+    <div class="nitro-wrap" id="nitroWrap">
+      <div class="nitro-fill" id="nitroFill"></div>
+      <div class="nitro-label" id="nitroLabel">NITRO READY</div>
+    </div>
+    <div id="plate">KA20 • NAYT</div>
+  </div>
+
+  <div id="touch">
+    <div class="pad">
+      <button class="touchbtn" id="tLeft" aria-label="Left">‹</button>
+      <button class="touchbtn" id="tRight" aria-label="Right">›</button>
+    </div>
+    <div class="pad">
+      <button class="touchbtn" id="tBrake" aria-label="Brake">−</button>
+      <button class="touchbtn" id="tGas" aria-label="Accelerate">+</button>
+      <button class="touchbtn nitro-btn" id="tNitro" aria-label="Nitro">NOS</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== START / GARAGE LOBBY ===================== -->
+<div class="overlay-screen" id="startScreen">
+  <div class="lobby-panel">
+    <div class="lobby-header">
+      <div>
+        <div class="eyebrow">KA20 • MULTIPLAYER NIGHT RUN</div>
+        <h1 class="game-logo">NAYT <span>LEGENDS</span></h1>
+      </div>
+      <div class="online-pill" style="font-size:11px;padding:6px 12px;">
+        <span class="dot-live"></span><span id="lobbyOnlineCount">1,428 ONLINE</span>
+      </div>
+    </div>
+
+    <div class="lobby-grid">
+      <!-- Left: Player & Room -->
+      <div class="card">
+        <div class="card-title">Driver Profile & Room</div>
+        <div class="input-group">
+          <input type="text" id="playerNameInput" class="text-input" maxlength="14" placeholder="Enter racer name...">
+        </div>
+        <div class="copy-row">
+          <div>
+            <div style="font-size:8px;letter-spacing:1.4px;color:#9fc4e8;font-weight:800;">ROOM INVITE CODE</div>
+            <div class="invite-code" id="inviteCodeText">NAYT-KA20-8841</div>
+          </div>
+          <button class="btn-copy" id="copyCodeBtn">COPY CODE</button>
+        </div>
+
+        <div class="card-title" style="margin-top:4px;">Race Mode</div>
+        <div class="mode-pills">
+          <button class="mode-btn active" data-mode="classic">CLASSIC<br><span style="opacity:.7;font-size:8px;">3.0 KM</span></button>
+          <button class="mode-btn" data-mode="endless">ENDLESS<br><span style="opacity:.7;font-size:8px;">HIGHWAY</span></button>
+          <button class="mode-btn" data-mode="timetrial">TIME TRIAL<br><span style="opacity:.7;font-size:8px;">90 SEC</span></button>
+        </div>
+
+        <div style="font-size:10px;color:#a8c2dc;line-height:1.5;margin-top:auto;">
           <strong style="color:#fff;">Controls:</strong> A/D or Arrows to steer • W/Up Gas • S/Down Brake • <strong style="color:var(--accent);">Space/Shift</strong> Nitr
